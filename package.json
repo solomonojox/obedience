@@ -3,12 +3,12 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "build:css": "node scripts/build-css.js",
+    "build:css": "node init && node scripts/build-css.js",
     "predev": "node scripts/build-css.js",
-    "dev": "next dev",
+    "dev": "node init && next dev",
     "prebuild": "node scripts/build-css.js",
-    "build": "next build",
-    "start": "next start",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "eslint"
   },
   "dependencies": {
